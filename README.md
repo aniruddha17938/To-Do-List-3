@@ -1,2 +1,2 @@
 # To-Do-List-3
-Python Project 9
+Simple To-Do list application using Flask and Python. 
